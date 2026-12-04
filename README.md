@@ -62,10 +62,10 @@ Hi 👋 Weny here.
 
 #### 👯 Check out my recent followers
 
+- [SereinSos](https://github.com/SereinSos)
 - [zhangfann](https://github.com/zhangfann)
 - [Tojan-Naiem](https://github.com/Tojan-Naiem)
 - [kyoku-seii](https://github.com/kyoku-seii)
 - [Linden1113](https://github.com/Linden1113)
-- [void-ptr974](https://github.com/void-ptr974)
 
 
