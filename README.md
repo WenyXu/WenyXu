@@ -8,19 +8,19 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
-- [fix(meta): honor the configured selector when draining datanodes](https://github.com/GreptimeTeam/greptimedb/pull/10915) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(mito2): preserve remote compaction output after a schema alter](https://github.com/GreptimeTeam/greptimedb/pull/10914) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [perf(sketch): pick up upstream weighted KLL updates](https://github.com/GreptimeTeam/greptimedb/pull/10888) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
-- [ci: support running the fuzz action from a subdirectory](https://github.com/GreptimeTeam/greptimedb/pull/10883) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
-- [feat(store-api): expose region index snapshots](https://github.com/GreptimeTeam/greptimedb/pull/10882) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
-- [perf(mito2): refill idle remote compaction slots with L0 units](https://github.com/GreptimeTeam/greptimedb/pull/10839) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [perf(kll): insert weighted updates directly into retained levels](https://github.com/apache/datasketches-rust/pull/431) on [apache/datasketches-rust](https://github.com/apache/datasketches-rust) (2 days ago)
-- [refactor(tests-integration): share cluster startup and region migration and repartition scenarios](https://github.com/GreptimeTeam/greptimedb/pull/10815) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [feat(http): support TLS for HTTP servers](https://github.com/GreptimeTeam/greptimedb/pull/10775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(meta): honor user providers for admin endpoints](https://github.com/GreptimeTeam/greptimedb/pull/10774) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [refactor: extract shared sketch states](https://github.com/GreptimeTeam/greptimedb/pull/10773) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(meta-srv): add follower migration hooks for the migrate RPC and datanode drain](https://github.com/GreptimeTeam/greptimedb/pull/10770) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [docs: add 1.3.2 release note](https://github.com/GreptimeTeam/docs/pull/3067) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (4 days ago)
+- [fix(meta): honor the configured selector when draining datanodes](https://github.com/GreptimeTeam/greptimedb/pull/10915) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(mito2): preserve remote compaction output after a schema alter](https://github.com/GreptimeTeam/greptimedb/pull/10914) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [perf(sketch): pick up upstream weighted KLL updates](https://github.com/GreptimeTeam/greptimedb/pull/10888) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
+- [ci: support running the fuzz action from a subdirectory](https://github.com/GreptimeTeam/greptimedb/pull/10883) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
+- [feat(store-api): expose region index snapshots](https://github.com/GreptimeTeam/greptimedb/pull/10882) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
+- [perf(mito2): refill idle remote compaction slots with L0 units](https://github.com/GreptimeTeam/greptimedb/pull/10839) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
+- [perf(kll): insert weighted updates directly into retained levels](https://github.com/apache/datasketches-rust/pull/431) on [apache/datasketches-rust](https://github.com/apache/datasketches-rust) (3 days ago)
+- [refactor(tests-integration): share cluster startup and region migration and repartition scenarios](https://github.com/GreptimeTeam/greptimedb/pull/10815) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
+- [feat(http): support TLS for HTTP servers](https://github.com/GreptimeTeam/greptimedb/pull/10775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
+- [fix(meta): honor user providers for admin endpoints](https://github.com/GreptimeTeam/greptimedb/pull/10774) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
+- [refactor: extract shared sketch states](https://github.com/GreptimeTeam/greptimedb/pull/10773) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
+- [feat(meta-srv): add follower migration hooks for the migrate RPC and datanode drain](https://github.com/GreptimeTeam/greptimedb/pull/10770) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
+- [docs: add 1.3.2 release note](https://github.com/GreptimeTeam/docs/pull/3067) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (5 days ago)
 - [feat(index): align MG capacity with KLL and add indexed Puffin blob lookups](https://github.com/GreptimeTeam/greptimedb/pull/10711) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [fix(mito2): read committed compaction inputs during edit and alter](https://github.com/GreptimeTeam/greptimedb/pull/10706) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [feat(index): extend column indexing](https://github.com/GreptimeTeam/greptimedb/pull/10698) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
@@ -36,7 +36,7 @@ Hi 👋 Weny here.
 
 #### ⭐ Check out my recent stars
 
-- [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails (1 day ago)
+- [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails (2 days ago)
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (1 month ago)
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. (3 months ago)
 - [expo/expo](https://github.com/expo/expo) - An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web. (3 months ago)
@@ -54,11 +54,11 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
-- [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (2 days ago)
-- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (3 days ago)
-- [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (3 days ago)
-- [WenyXu/WenyXu.github.io](https://github.com/WenyXu/WenyXu.github.io) -  (4 days ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (2 days ago)
+- [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (3 days ago)
+- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (4 days ago)
+- [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (4 days ago)
+- [WenyXu/WenyXu.github.io](https://github.com/WenyXu/WenyXu.github.io) -  (5 days ago)
 
 #### 👯 Check out my recent followers
 
