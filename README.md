@@ -8,6 +8,9 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [perf: collect heartbeat SST statistics in one pass on the blocking pool](https://github.com/GreptimeTeam/greptimedb/pull/10972) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(metric-engine): reject rows whose value count differs from the schema](https://github.com/GreptimeTeam/greptimedb/pull/10970) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [docs: explain affinity fallback during datanode drain](https://github.com/GreptimeTeam/docs/pull/3079) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
 - [fix(meta): prevent skip-WAL alters from deadlocking with repartition](https://github.com/GreptimeTeam/greptimedb/pull/10955) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(meta): honor the configured selector when draining datanodes](https://github.com/GreptimeTeam/greptimedb/pull/10915) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [fix(mito2): preserve remote compaction output after a schema alter](https://github.com/GreptimeTeam/greptimedb/pull/10914) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
@@ -30,9 +33,6 @@ Hi 👋 Weny here.
 - [fix: skip inactive datanodes during inspection and expire stale registrations](https://github.com/GreptimeTeam/greptimedb/pull/10630) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [chore: prepare v1.3.2 release candidate](https://github.com/GreptimeTeam/greptimedb/pull/10627) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [fix(procedure): recover from the last readable checkpoint](https://github.com/GreptimeTeam/greptimedb/pull/10612) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [fix(meta): persist segmented procedure checkpoints atomically on RDS](https://github.com/GreptimeTeam/greptimedb/pull/10604) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [refactor(meta): make coordinated invalidation the default for metadata caches](https://github.com/GreptimeTeam/greptimedb/pull/10550) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 weeks ago)
-- [fix(mito-codec): align sparse metric rows with physical region fields](https://github.com/GreptimeTeam/greptimedb/pull/10543) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 weeks ago)
 
 #### ⭐ Check out my recent stars
 
@@ -62,10 +62,10 @@ Hi 👋 Weny here.
 
 #### 👯 Check out my recent followers
 
+- [wonkyDD](https://github.com/wonkyDD)
 - [SereinSos](https://github.com/SereinSos)
 - [zhangfann](https://github.com/zhangfann)
 - [Tojan-Naiem](https://github.com/Tojan-Naiem)
 - [kyoku-seii](https://github.com/kyoku-seii)
-- [Linden1113](https://github.com/Linden1113)
 
 
