@@ -8,6 +8,8 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [feat(proto): support altering column sketch indexes](https://github.com/GreptimeTeam/greptime-proto/pull/362) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (today)
+- [feat(sql): support HLL, KLL, and MG indexes in CREATE TABLE](https://github.com/GreptimeTeam/greptimedb/pull/11031) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(meta-srv): use the leader cache for table route point reads](https://github.com/GreptimeTeam/greptimedb/pull/11019) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(operator): preserve table info when refreshing write routes](https://github.com/GreptimeTeam/greptimedb/pull/11018) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [perf: collect heartbeat SST statistics in one pass on the blocking pool](https://github.com/GreptimeTeam/greptimedb/pull/10972) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -31,8 +33,6 @@ Hi 👋 Weny here.
 - [fix(mito2): read committed compaction inputs during edit and alter](https://github.com/GreptimeTeam/greptimedb/pull/10706) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [feat(index): extend column indexing](https://github.com/GreptimeTeam/greptimedb/pull/10698) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [fix(mito2): allow table compaction publication after adding nullable sparse tags](https://github.com/GreptimeTeam/greptimedb/pull/10681) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [fix(mito2): make table compaction publication retries idempotent](https://github.com/GreptimeTeam/greptimedb/pull/10651) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [fix: skip inactive datanodes during inspection and expire stale registrations](https://github.com/GreptimeTeam/greptimedb/pull/10630) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 
 #### ⭐ Check out my recent stars
 
