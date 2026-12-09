@@ -8,22 +8,22 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
-- [feat(proto): support altering column sketch indexes](https://github.com/GreptimeTeam/greptime-proto/pull/362) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (today)
-- [feat(sql): support HLL, KLL, and MG indexes in CREATE TABLE](https://github.com/GreptimeTeam/greptimedb/pull/11031) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(meta-srv): use the leader cache for table route point reads](https://github.com/GreptimeTeam/greptimedb/pull/11019) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(operator): preserve table info when refreshing write routes](https://github.com/GreptimeTeam/greptimedb/pull/11018) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [perf: collect heartbeat SST statistics in one pass on the blocking pool](https://github.com/GreptimeTeam/greptimedb/pull/10972) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
-- [fix(metric-engine): reject rows whose value count differs from the schema](https://github.com/GreptimeTeam/greptimedb/pull/10970) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
-- [docs: explain affinity fallback during datanode drain](https://github.com/GreptimeTeam/docs/pull/3079) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (1 day ago)
-- [fix(meta): prevent skip-WAL alters from deadlocking with repartition](https://github.com/GreptimeTeam/greptimedb/pull/10955) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
-- [fix(meta): honor the configured selector when draining datanodes](https://github.com/GreptimeTeam/greptimedb/pull/10915) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [fix(mito2): preserve remote compaction output after a schema alter](https://github.com/GreptimeTeam/greptimedb/pull/10914) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [perf(sketch): pick up upstream weighted KLL updates](https://github.com/GreptimeTeam/greptimedb/pull/10888) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [ci: support running the fuzz action from a subdirectory](https://github.com/GreptimeTeam/greptimedb/pull/10883) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [feat(store-api): expose region index snapshots](https://github.com/GreptimeTeam/greptimedb/pull/10882) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [perf(mito2): refill idle remote compaction slots with L0 units](https://github.com/GreptimeTeam/greptimedb/pull/10839) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [perf(kll): insert weighted updates directly into retained levels](https://github.com/apache/datasketches-rust/pull/431) on [apache/datasketches-rust](https://github.com/apache/datasketches-rust) (6 days ago)
-- [refactor(tests-integration): share cluster startup and region migration and repartition scenarios](https://github.com/GreptimeTeam/greptimedb/pull/10815) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
+- [feat(proto): support altering column sketch indexes](https://github.com/GreptimeTeam/greptime-proto/pull/362) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (1 day ago)
+- [feat(sql): support CREATE and ALTER for HLL, KLL, and MG indexes](https://github.com/GreptimeTeam/greptimedb/pull/11031) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(meta-srv): use the leader cache for table route point reads](https://github.com/GreptimeTeam/greptimedb/pull/11019) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(operator): preserve table info when refreshing write routes](https://github.com/GreptimeTeam/greptimedb/pull/11018) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [perf: collect heartbeat SST statistics in one pass on the blocking pool](https://github.com/GreptimeTeam/greptimedb/pull/10972) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
+- [fix(metric-engine): reject rows whose value count differs from the schema](https://github.com/GreptimeTeam/greptimedb/pull/10970) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
+- [docs: explain affinity fallback during datanode drain](https://github.com/GreptimeTeam/docs/pull/3079) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (2 days ago)
+- [fix(meta): prevent skip-WAL alters from deadlocking with repartition](https://github.com/GreptimeTeam/greptimedb/pull/10955) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
+- [fix(meta): honor the configured selector when draining datanodes](https://github.com/GreptimeTeam/greptimedb/pull/10915) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [fix(mito2): preserve remote compaction output after a schema alter](https://github.com/GreptimeTeam/greptimedb/pull/10914) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [perf(sketch): pick up upstream weighted KLL updates](https://github.com/GreptimeTeam/greptimedb/pull/10888) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
+- [ci: support running the fuzz action from a subdirectory](https://github.com/GreptimeTeam/greptimedb/pull/10883) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
+- [feat(store-api): expose region index snapshots](https://github.com/GreptimeTeam/greptimedb/pull/10882) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
+- [perf(mito2): refill idle remote compaction slots with L0 units](https://github.com/GreptimeTeam/greptimedb/pull/10839) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
+- [perf(kll): insert weighted updates directly into retained levels](https://github.com/apache/datasketches-rust/pull/431) on [apache/datasketches-rust](https://github.com/apache/datasketches-rust) (1 week ago)
+- [refactor(tests-integration): share cluster startup and region migration and repartition scenarios](https://github.com/GreptimeTeam/greptimedb/pull/10815) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [feat(http): support TLS for HTTP servers](https://github.com/GreptimeTeam/greptimedb/pull/10775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [fix(meta): honor user providers for admin endpoints](https://github.com/GreptimeTeam/greptimedb/pull/10774) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [refactor: extract shared sketch states](https://github.com/GreptimeTeam/greptimedb/pull/10773) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
@@ -36,8 +36,8 @@ Hi 👋 Weny here.
 
 #### ⭐ Check out my recent stars
 
-- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (3 days ago)
-- [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails (5 days ago)
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (4 days ago)
+- [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails (6 days ago)
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (1 month ago)
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. (3 months ago)
 - [expo/expo](https://github.com/expo/expo) - An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web. (3 months ago)
@@ -54,8 +54,8 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
-- [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (6 days ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (1 week ago)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 week ago)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 week ago)
 - [WenyXu/WenyXu.github.io](https://github.com/WenyXu/WenyXu.github.io) -  (1 week ago)
