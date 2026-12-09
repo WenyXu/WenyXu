@@ -8,7 +8,10 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
-- [feat(proto): support altering column sketch indexes](https://github.com/GreptimeTeam/greptime-proto/pull/362) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (1 day ago)
+- [perf(datanode): decouple region storage scans from heartbeat sends](https://github.com/GreptimeTeam/greptimedb/pull/11072) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [test(sqlness): cover sketch DDL rejection in the default build](https://github.com/GreptimeTeam/greptimedb/pull/11070) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(meta): delay election retries after failures](https://github.com/GreptimeTeam/greptimedb/pull/11067) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(proto): add HLL, KLL, and MG variants to index ALTER requests](https://github.com/GreptimeTeam/greptime-proto/pull/362) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (1 day ago)
 - [feat(sql): support CREATE and ALTER for HLL, KLL, and MG indexes](https://github.com/GreptimeTeam/greptimedb/pull/11031) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [fix(meta-srv): use the leader cache for table route point reads](https://github.com/GreptimeTeam/greptimedb/pull/11019) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [fix(operator): preserve table info when refreshing write routes](https://github.com/GreptimeTeam/greptimedb/pull/11018) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -30,9 +33,6 @@ Hi 👋 Weny here.
 - [feat(meta-srv): add follower migration hooks for the migrate RPC and datanode drain](https://github.com/GreptimeTeam/greptimedb/pull/10770) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [docs: add 1.3.2 release note](https://github.com/GreptimeTeam/docs/pull/3067) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (1 week ago)
 - [feat(index): align MG capacity with KLL and add indexed Puffin blob lookups](https://github.com/GreptimeTeam/greptimedb/pull/10711) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [fix(mito2): read committed compaction inputs during edit and alter](https://github.com/GreptimeTeam/greptimedb/pull/10706) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [feat(index): extend column indexing](https://github.com/GreptimeTeam/greptimedb/pull/10698) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [fix(mito2): allow table compaction publication after adding nullable sparse tags](https://github.com/GreptimeTeam/greptimedb/pull/10681) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,11 +54,11 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
+- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (today)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (1 week ago)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 week ago)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 week ago)
-- [WenyXu/WenyXu.github.io](https://github.com/WenyXu/WenyXu.github.io) -  (1 week ago)
 
 #### 👯 Check out my recent followers
 
