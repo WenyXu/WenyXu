@@ -8,6 +8,10 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [feat(store-api): support early-stop KLL coverage reads](https://github.com/GreptimeTeam/greptimedb/pull/11140) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [docs: update Metasrv admin responses and upgrade guidance](https://github.com/GreptimeTeam/docs/pull/3099) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
+- [fix(meta): discard broken MySQL election sessions and back off retries](https://github.com/GreptimeTeam/greptimedb/pull/11130) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(meta)!: negotiate admin responses and remove gRPC-port admin routes](https://github.com/GreptimeTeam/greptimedb/pull/11129) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(repartition): accept multiple columns in repartition hints](https://github.com/GreptimeTeam/greptimedb/pull/11112) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [feat(grafana): show remote compaction metrics and logs](https://github.com/GreptimeTeam/greptimedb/pull/11099) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [ci: add a manual TSBS benchmark for GreptimeDB and InfluxDB 3 Core](https://github.com/GreptimeTeam/greptimedb/pull/11098) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -29,10 +33,6 @@ Hi 👋 Weny here.
 - [docs: explain affinity fallback during datanode drain](https://github.com/GreptimeTeam/docs/pull/3079) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (4 days ago)
 - [fix(meta): prevent skip-WAL alters from deadlocking with repartition](https://github.com/GreptimeTeam/greptimedb/pull/10955) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 - [fix(meta): honor the configured selector when draining datanodes](https://github.com/GreptimeTeam/greptimedb/pull/10915) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [fix(mito2): preserve remote compaction output after a schema alter](https://github.com/GreptimeTeam/greptimedb/pull/10914) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [perf(sketch): pick up upstream weighted KLL updates](https://github.com/GreptimeTeam/greptimedb/pull/10888) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [ci: support running the fuzz action from a subdirectory](https://github.com/GreptimeTeam/greptimedb/pull/10883) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [feat(store-api): expose region index snapshots](https://github.com/GreptimeTeam/greptimedb/pull/10882) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,18 +54,18 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
+- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (today)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 day ago)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 day ago)
-- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (2 days ago)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (1 week ago)
 
 #### 👯 Check out my recent followers
 
+- [ToanPV90](https://github.com/ToanPV90)
 - [wonkyDD](https://github.com/wonkyDD)
 - [SereinSos](https://github.com/SereinSos)
 - [zhangfann](https://github.com/zhangfann)
 - [Tojan-Naiem](https://github.com/Tojan-Naiem)
-- [kyoku-seii](https://github.com/kyoku-seii)
 
 
