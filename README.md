@@ -8,6 +8,7 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [docs(skills): add a GreptimeDB deadlock diagnosis skill](https://github.com/GreptimeTeam/docs/pull/3107) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
 - [feat(mito2): allow altering the remote compaction option](https://github.com/GreptimeTeam/greptimedb/pull/11156) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [feat(store-api): support early-stop KLL coverage reads](https://github.com/GreptimeTeam/greptimedb/pull/11140) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [docs: update Metasrv admin responses and upgrade guidance](https://github.com/GreptimeTeam/docs/pull/3099) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (2 days ago)
@@ -32,7 +33,6 @@ Hi 👋 Weny here.
 - [perf: collect heartbeat SST statistics in one pass on the blocking pool](https://github.com/GreptimeTeam/greptimedb/pull/10972) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
 - [fix(metric-engine): reject rows whose value count differs from the schema](https://github.com/GreptimeTeam/greptimedb/pull/10970) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
 - [docs: explain affinity fallback during datanode drain](https://github.com/GreptimeTeam/docs/pull/3079) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (6 days ago)
-- [fix(meta): prevent skip-WAL alters from deadlocking with repartition](https://github.com/GreptimeTeam/greptimedb/pull/10955) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
 
 #### ⭐ Check out my recent stars
 
