@@ -8,13 +8,17 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [build(object-store): upgrade OpenDAL to 0.60](https://github.com/GreptimeTeam/greptimedb/pull/11208) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(mito2): support indexed Narthex ingest, flush and compaction](https://github.com/GreptimeTeam/greptimedb/pull/11202) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(store-api): query sketch items and share group diagnostics](https://github.com/GreptimeTeam/greptimedb/pull/11198) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(proto): pair sketch operations with columns and share coverage](https://github.com/GreptimeTeam/greptime-proto/pull/363) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (today)
 - [feat(mito2): allow queries to skip missing SSTs](https://github.com/GreptimeTeam/greptimedb/pull/11186) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(meta)!: return not found for unknown procedure IDs](https://github.com/GreptimeTeam/greptimedb/pull/11184) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(mito): allow remote compaction to publish during alter](https://github.com/GreptimeTeam/greptimedb/pull/11183) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [docs(skills): add a skill for diagnosing GreptimeDB deadlocks](https://github.com/GreptimeTeam/greptimedb/pull/11182) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [docs(skills): add a GreptimeDB deadlock diagnosis skill](https://github.com/GreptimeTeam/docs/pull/3107) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (1 day ago)
 - [feat(mito2): allow altering the remote compaction option](https://github.com/GreptimeTeam/greptimedb/pull/11156) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [feat(store-api): support early-stop KLL coverage reads](https://github.com/GreptimeTeam/greptimedb/pull/11140) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
+- [fix(store-api): remove sketch query size limits](https://github.com/GreptimeTeam/greptimedb/pull/11140) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [docs: update Metasrv admin responses and upgrade guidance](https://github.com/GreptimeTeam/docs/pull/3099) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (3 days ago)
 - [fix(meta): discard broken MySQL election sessions and back off retries](https://github.com/GreptimeTeam/greptimedb/pull/11130) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [feat(meta)!: negotiate admin responses and remove gRPC-port admin routes](https://github.com/GreptimeTeam/greptimedb/pull/11129) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
@@ -29,10 +33,6 @@ Hi 👋 Weny here.
 - [docs: recommend sketch indexes for Auto Repartition](https://github.com/GreptimeTeam/docs/pull/3088) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (4 days ago)
 - [perf(datanode): decouple region storage scans from heartbeat sends](https://github.com/GreptimeTeam/greptimedb/pull/11072) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
 - [test(sqlness): cover sketch DDL rejection in the default build](https://github.com/GreptimeTeam/greptimedb/pull/11070) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [fix(meta): delay election retries after failures](https://github.com/GreptimeTeam/greptimedb/pull/11067) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [feat(proto): add HLL, KLL, and MG variants to index ALTER requests](https://github.com/GreptimeTeam/greptime-proto/pull/362) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (6 days ago)
-- [feat(sql): support CREATE and ALTER for HLL, KLL, and MG indexes](https://github.com/GreptimeTeam/greptimedb/pull/11031) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [fix(meta-srv): use the leader cache for table route point reads](https://github.com/GreptimeTeam/greptimedb/pull/11019) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -55,8 +55,8 @@ Hi 👋 Weny here.
 #### 👷 Check out what I'm currently working on
 
 - [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
-- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (3 days ago)
-- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (4 days ago)
+- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (today)
+- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (today)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (4 days ago)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (1 week ago)
 
