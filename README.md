@@ -8,6 +8,10 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [perf(mito2): parallelize checkpoint, delta and staging blob transfers](https://github.com/GreptimeTeam/greptimedb/pull/11317) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(servers): split frontend and datanode listener builders](https://github.com/GreptimeTeam/greptimedb/pull/11308) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(sql): preserve WITH clauses when formatting SQL statements](https://github.com/GreptimeTeam/greptimedb/pull/11304) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(build): narrow DataFusion dependencies in shared crates](https://github.com/GreptimeTeam/greptimedb/pull/11303) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [refactor(meta-client): decouple plugin traits from common-options](https://github.com/GreptimeTeam/greptimedb/pull/11298) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [refactor(servers): decouple logical table writes from metric-engine](https://github.com/GreptimeTeam/greptimedb/pull/11288) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [build: scope SQLx macros to fuzz tests and trim servers build deps](https://github.com/GreptimeTeam/greptimedb/pull/11283) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
@@ -29,10 +33,6 @@ Hi 👋 Weny here.
 - [fix(mito): allow remote compaction to publish during alter](https://github.com/GreptimeTeam/greptimedb/pull/11183) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [docs(skills): add a skill for diagnosing GreptimeDB deadlocks](https://github.com/GreptimeTeam/greptimedb/pull/11182) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [docs(skills): add a GreptimeDB deadlock diagnosis skill](https://github.com/GreptimeTeam/docs/pull/3107) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (3 days ago)
-- [feat(mito2): allow altering the remote compaction option](https://github.com/GreptimeTeam/greptimedb/pull/11156) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [fix(store-api): remove sketch query size limits](https://github.com/GreptimeTeam/greptimedb/pull/11140) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [docs: update Metasrv admin responses and upgrade guidance](https://github.com/GreptimeTeam/docs/pull/3099) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (5 days ago)
-- [fix(meta): discard broken MySQL election sessions and back off retries](https://github.com/GreptimeTeam/greptimedb/pull/11130) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
 
 #### ⭐ Check out my recent stars
 
