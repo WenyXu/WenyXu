@@ -8,6 +8,15 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [perf(mito2): cancel unpublished checkpoints on staging entry](https://github.com/GreptimeTeam/greptimedb/pull/11348) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [perf(mito2): share file metadata across region edits and staging](https://github.com/GreptimeTeam/greptimedb/pull/11347) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [perf(mito2): encode the file inventory once per region split](https://github.com/GreptimeTeam/greptimedb/pull/11346) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [perf(mito2): stream remapped manifests into bounded staging uploads](https://github.com/GreptimeTeam/greptimedb/pull/11345) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [perf(mito2): reuse the committed local manifest for remapping](https://github.com/GreptimeTeam/greptimedb/pull/11344) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(cli): decouple metadata tools from standalone](https://github.com/GreptimeTeam/greptimedb/pull/11342) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(common-function): decouple procedure handlers from catalog](https://github.com/GreptimeTeam/greptimedb/pull/11341) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(mito2): preserve index coverage during Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11339) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(meta-client): retry store reads on unavailable connections [Backport release/v1.3]](https://github.com/GreptimeTeam/greptimedb/pull/11338) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [perf(mito2): parallelize checkpoint, delta and staging blob transfers](https://github.com/GreptimeTeam/greptimedb/pull/11317) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [refactor(servers): split frontend and datanode listener builders](https://github.com/GreptimeTeam/greptimedb/pull/11308) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [fix(sql): preserve WITH clauses when formatting SQL statements](https://github.com/GreptimeTeam/greptimedb/pull/11304) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -24,15 +33,6 @@ Hi 👋 Weny here.
 - [fix(meta-client): retry store reads on unavailable connections](https://github.com/GreptimeTeam/greptimedb/pull/11245) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [feat(query): bind catalog-backed table functions asynchronously](https://github.com/GreptimeTeam/greptimedb/pull/11234) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(meta): make legacy RPC maintenance endpoints opt-in](https://github.com/GreptimeTeam/greptimedb/pull/11226) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [build(object-store): upgrade OpenDAL to 0.60](https://github.com/GreptimeTeam/greptimedb/pull/11208) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(mito2): support indexed Narthex ingest, flush and compaction](https://github.com/GreptimeTeam/greptimedb/pull/11202) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(store-api): query sketch items and share group diagnostics](https://github.com/GreptimeTeam/greptimedb/pull/11198) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(proto): pair sketch operations with columns and share coverage](https://github.com/GreptimeTeam/greptime-proto/pull/363) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (3 days ago)
-- [feat(mito2): allow queries to skip missing SSTs](https://github.com/GreptimeTeam/greptimedb/pull/11186) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(meta)!: return not found for unknown procedure IDs](https://github.com/GreptimeTeam/greptimedb/pull/11184) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(mito): allow remote compaction to publish during alter](https://github.com/GreptimeTeam/greptimedb/pull/11183) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [docs(skills): add a skill for diagnosing GreptimeDB deadlocks](https://github.com/GreptimeTeam/greptimedb/pull/11182) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [docs(skills): add a GreptimeDB deadlock diagnosis skill](https://github.com/GreptimeTeam/docs/pull/3107) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (4 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,7 +54,7 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (3 days ago)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (3 days ago)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 week ago)
