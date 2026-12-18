@@ -8,7 +8,12 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
-- [perf(mito2): share split inventories and reuse manifest buffers](https://github.com/GreptimeTeam/greptimedb/pull/11391) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(metric-engine): enable KLL on internal metric columns by default](https://github.com/GreptimeTeam/greptimedb/pull/11408) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(table): reject repartition column hints on physical metric tables](https://github.com/GreptimeTeam/greptimedb/pull/11407) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(mito2): clarify manifest remapping and codec naming](https://github.com/GreptimeTeam/greptimedb/pull/11401) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [perf(mito2): coalesce projected reads for full Narthex samples scans](https://github.com/GreptimeTeam/greptimedb/pull/11400) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(mito2): rebuild missing Narthex series indexes from retained samples](https://github.com/GreptimeTeam/greptimedb/pull/11399) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [perf(mito2): reduce manifest I/O and memory usage during repartition](https://github.com/GreptimeTeam/greptimedb/pull/11391) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [docs: add 1.3.3 release note](https://github.com/GreptimeTeam/docs/pull/3121) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
 - [chore: bump version to 1.3.3](https://github.com/GreptimeTeam/greptimedb/pull/11381) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [ci: report lost Cargo build parallelism on pull requests](https://github.com/GreptimeTeam/greptimedb/pull/11369) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -28,11 +33,6 @@ Hi 👋 Weny here.
 - [refactor(servers): split frontend and datanode listener builders](https://github.com/GreptimeTeam/greptimedb/pull/11308) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(sql): preserve WITH clauses when formatting SQL statements](https://github.com/GreptimeTeam/greptimedb/pull/11304) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [refactor(build): narrow DataFusion dependencies in shared crates](https://github.com/GreptimeTeam/greptimedb/pull/11303) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [refactor(meta-client): decouple plugin traits from common-options](https://github.com/GreptimeTeam/greptimedb/pull/11298) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [refactor(servers): decouple logical table writes from metric-engine](https://github.com/GreptimeTeam/greptimedb/pull/11288) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [build: scope SQLx macros to fuzz tests and trim servers build deps](https://github.com/GreptimeTeam/greptimedb/pull/11283) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [perf(cmd): share the async App adapter across built-in commands](https://github.com/GreptimeTeam/greptimedb/pull/11282) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [perf(datanode): use static dispatch for heartbeat handler futures](https://github.com/GreptimeTeam/greptimedb/pull/11281) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -55,9 +55,9 @@ Hi 👋 Weny here.
 #### 👷 Check out what I'm currently working on
 
 - [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
-- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 day ago)
+- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (today)
+- [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (today)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (4 days ago)
-- [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 week ago)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (2 weeks ago)
 
 #### 👯 Check out my recent followers
