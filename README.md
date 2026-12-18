@@ -8,9 +8,12 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [perf(mito2): share split inventories and reuse manifest buffers](https://github.com/GreptimeTeam/greptimedb/pull/11391) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [docs: add 1.3.3 release note](https://github.com/GreptimeTeam/docs/pull/3121) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
+- [chore: bump version to 1.3.3](https://github.com/GreptimeTeam/greptimedb/pull/11381) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [ci: report lost Cargo build parallelism on pull requests](https://github.com/GreptimeTeam/greptimedb/pull/11369) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [perf(mito2): parallelize JSON conversion for large manifest file sets](https://github.com/GreptimeTeam/greptimedb/pull/11367) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
-- [fix(fuzz): retry refused repartition merges on release/v1.3](https://github.com/GreptimeTeam/greptimedb/pull/11365) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(fuzz): backport repartition and chaos test fixes to release/v1.3](https://github.com/GreptimeTeam/greptimedb/pull/11365) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [ci: refresh the v1.3 compatibility window for v1.3.2](https://github.com/GreptimeTeam/greptimedb/pull/11364) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [perf(mito2): cancel unpublished checkpoints on staging entry](https://github.com/GreptimeTeam/greptimedb/pull/11348) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [perf(mito2): share file metadata across region edits and staging](https://github.com/GreptimeTeam/greptimedb/pull/11347) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -30,9 +33,6 @@ Hi 👋 Weny here.
 - [build: scope SQLx macros to fuzz tests and trim servers build deps](https://github.com/GreptimeTeam/greptimedb/pull/11283) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [perf(cmd): share the async App adapter across built-in commands](https://github.com/GreptimeTeam/greptimedb/pull/11282) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [perf(datanode): use static dispatch for heartbeat handler futures](https://github.com/GreptimeTeam/greptimedb/pull/11281) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [feat(wal): gate object store WAL behind the object-store-wal feature](https://github.com/GreptimeTeam/greptimedb/pull/11261) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(wal): gate Kafka WAL behind the kafka-wal feature](https://github.com/GreptimeTeam/greptimedb/pull/11260) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [docs: explain how to enable the maintenance API on the Metasrv RPC port](https://github.com/GreptimeTeam/docs/pull/3116) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (3 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,7 +54,7 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 day ago)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (4 days ago)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 week ago)
