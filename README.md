@@ -8,6 +8,10 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(partition): preserve equality predicates across range splits](https://github.com/GreptimeTeam/greptimedb/pull/11468) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(repartition): prepare private split targets before cutover](https://github.com/GreptimeTeam/greptimedb/pull/11467) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(operator): restrict Narthex physical table partition keys](https://github.com/GreptimeTeam/greptimedb/pull/11466) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(operator): restrict Narthex physical table partition keys](https://github.com/WenyXu/greptimedb/pull/6) on [WenyXu/greptimedb](https://github.com/WenyXu/greptimedb) (today)
 - [refactor(cmd): expose BuiltinApp with pre_start for enterprise commands](https://github.com/GreptimeTeam/greptimedb/pull/11462) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(partition): derive TSID when routing logical metric writes](https://github.com/GreptimeTeam/greptimedb/pull/11458) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(metric-engine): support table ID hash partitions at creation](https://github.com/GreptimeTeam/greptimedb/pull/11451) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
@@ -29,13 +33,10 @@ Hi 👋 Weny here.
 - [perf(mito2): encode the file inventory once per region split](https://github.com/GreptimeTeam/greptimedb/pull/11346) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [perf(mito2): stream remapped manifests into bounded staging uploads](https://github.com/GreptimeTeam/greptimedb/pull/11345) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [perf(mito2): reuse the committed local manifest for remapping](https://github.com/GreptimeTeam/greptimedb/pull/11344) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [refactor(cli): decouple metadata tools from standalone](https://github.com/GreptimeTeam/greptimedb/pull/11342) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [refactor(common-function): decouple procedure handlers from catalog](https://github.com/GreptimeTeam/greptimedb/pull/11341) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [fix(mito2): preserve index coverage during Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11339) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [fix(meta-client): retry store reads on unavailable connections [Backport release/v1.3]](https://github.com/GreptimeTeam/greptimedb/pull/11338) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 
 #### ⭐ Check out my recent stars
 
+- [tcchen2026/r86](https://github.com/tcchen2026/r86) - A heavily optimized x86 emulator. (today)
 - [messense/homebrew-macos-cross-toolchains](https://github.com/messense/homebrew-macos-cross-toolchains) - macOS cross compiler toolchains (today)
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (2 weeks ago)
 - [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails (2 weeks ago)
@@ -50,7 +51,6 @@ Hi 👋 Weny here.
 - [LukasNiessen/kubernetes-skill](https://github.com/LukasNiessen/kubernetes-skill) - Kubernetes Skill for Claude Code and Codex. LLMs hallucinate a lot with K8s - KubeShark fixes this. It eliminates hallucinations and grounds your Kubernetes, Helm etc official best practices. (5 months ago)
 - [alvinunreal/oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) - Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks (5 months ago)
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent. (5 months ago)
-- [earendil-works/pi](https://github.com/earendil-works/pi) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI (5 months ago)
 
 #### 👷 Check out what I'm currently working on
 
