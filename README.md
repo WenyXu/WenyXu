@@ -8,6 +8,9 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [refactor(cmd): expose BuiltinApp with pre_start for enterprise commands](https://github.com/GreptimeTeam/greptimedb/pull/11462) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(partition): derive TSID when routing logical metric writes](https://github.com/GreptimeTeam/greptimedb/pull/11458) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(metric-engine): support table ID hash partitions at creation](https://github.com/GreptimeTeam/greptimedb/pull/11451) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(skill): resolve Linux targets for development images on macOS](https://github.com/GreptimeTeam/greptimedb/pull/11446) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(metric-engine): enable KLL on internal metric columns by default](https://github.com/GreptimeTeam/greptimedb/pull/11408) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [fix(table): reject repartition column hints on physical metric tables](https://github.com/GreptimeTeam/greptimedb/pull/11407) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -30,9 +33,6 @@ Hi 👋 Weny here.
 - [refactor(common-function): decouple procedure handlers from catalog](https://github.com/GreptimeTeam/greptimedb/pull/11341) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(mito2): preserve index coverage during Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11339) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(meta-client): retry store reads on unavailable connections [Backport release/v1.3]](https://github.com/GreptimeTeam/greptimedb/pull/11338) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [perf(mito2): parallelize checkpoint, delta and staging blob transfers](https://github.com/GreptimeTeam/greptimedb/pull/11317) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [refactor(servers): split frontend and datanode listener builders](https://github.com/GreptimeTeam/greptimedb/pull/11308) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(sql): preserve WITH clauses when formatting SQL statements](https://github.com/GreptimeTeam/greptimedb/pull/11304) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 
 #### ⭐ Check out my recent stars
 
