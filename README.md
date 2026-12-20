@@ -8,6 +8,10 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [refactor(standalone): compile local adapters alongside frontend](https://github.com/GreptimeTeam/greptimedb/pull/11482) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [perf(mito2): remove common-function from production dependencies](https://github.com/GreptimeTeam/greptimedb/pull/11481) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(client): encode region plans without the query crate](https://github.com/GreptimeTeam/greptimedb/pull/11480) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(query): decouple query planning from the catalog implementation](https://github.com/GreptimeTeam/greptimedb/pull/11479) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(partition): preserve equality predicates across range splits](https://github.com/GreptimeTeam/greptimedb/pull/11468) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [feat(repartition): prepare private split targets before cutover](https://github.com/GreptimeTeam/greptimedb/pull/11467) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [fix(operator): restrict Narthex physical table partition keys](https://github.com/GreptimeTeam/greptimedb/pull/11466) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -29,10 +33,6 @@ Hi 👋 Weny here.
 - [fix(fuzz): backport repartition and chaos test fixes to release/v1.3](https://github.com/GreptimeTeam/greptimedb/pull/11365) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [ci: refresh the v1.3 compatibility window for v1.3.2](https://github.com/GreptimeTeam/greptimedb/pull/11364) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [perf(mito2): cancel unpublished checkpoints on staging entry](https://github.com/GreptimeTeam/greptimedb/pull/11348) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [perf(mito2): share file metadata across region edits and staging](https://github.com/GreptimeTeam/greptimedb/pull/11347) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [perf(mito2): encode the file inventory once per region split](https://github.com/GreptimeTeam/greptimedb/pull/11346) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [perf(mito2): stream remapped manifests into bounded staging uploads](https://github.com/GreptimeTeam/greptimedb/pull/11345) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [perf(mito2): reuse the committed local manifest for remapping](https://github.com/GreptimeTeam/greptimedb/pull/11344) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 
 #### ⭐ Check out my recent stars
 
