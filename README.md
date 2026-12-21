@@ -8,6 +8,13 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [refactor(mito2): isolate region leadership transitions](https://github.com/GreptimeTeam/greptimedb/pull/11507) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(mito2): separate leader mode from region operations](https://github.com/GreptimeTeam/greptimedb/pull/11506) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [chore(toolchain): upgrade stable Rust to 1.100.1](https://github.com/GreptimeTeam/greptimedb/pull/11505) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [docs: explain Narthex partition keys and Auto Repartition](https://github.com/GreptimeTeam/docs/pull/3133) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
+- [perf(build): use the next trait solver for development and CI](https://github.com/GreptimeTeam/greptimedb/pull/11502) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(mito2): separate leader mode from region operations](https://github.com/GreptimeTeam/greptimedb/pull/11498) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(mito2): queue bulk inserts while entering staging](https://github.com/GreptimeTeam/greptimedb/pull/11496) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(metric-engine): limit hint restrictions and KLL defaults to Narthex](https://github.com/GreptimeTeam/greptimedb/pull/11488) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [refactor(standalone): compile local adapters alongside frontend](https://github.com/GreptimeTeam/greptimedb/pull/11482) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [perf(mito2): remove common-function from production dependencies](https://github.com/GreptimeTeam/greptimedb/pull/11481) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -26,13 +33,6 @@ Hi 👋 Weny here.
 - [refactor(mito2): clarify manifest remapping and codec naming](https://github.com/GreptimeTeam/greptimedb/pull/11401) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [perf(mito2): coalesce projected reads for full Narthex samples scans](https://github.com/GreptimeTeam/greptimedb/pull/11400) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [fix(mito2): rebuild missing Narthex series indexes from retained samples](https://github.com/GreptimeTeam/greptimedb/pull/11399) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [perf(mito2): reduce manifest I/O and memory usage during repartition](https://github.com/GreptimeTeam/greptimedb/pull/11391) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [docs: add 1.3.3 release note](https://github.com/GreptimeTeam/docs/pull/3121) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (3 days ago)
-- [chore: bump version to 1.3.3](https://github.com/GreptimeTeam/greptimedb/pull/11381) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [ci: report lost Cargo build parallelism on pull requests](https://github.com/GreptimeTeam/greptimedb/pull/11369) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [perf(mito2): parallelize JSON conversion for large manifest file sets](https://github.com/GreptimeTeam/greptimedb/pull/11367) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [fix(fuzz): backport repartition and chaos test fixes to release/v1.3](https://github.com/GreptimeTeam/greptimedb/pull/11365) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [ci: refresh the v1.3 compatibility window for v1.3.2](https://github.com/GreptimeTeam/greptimedb/pull/11364) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,8 +54,8 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (2 days ago)
-- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (3 days ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
+- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (today)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (3 days ago)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (1 week ago)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (2 weeks ago)
