@@ -8,6 +8,7 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(metric-engine): limit hint restrictions and KLL defaults to Narthex](https://github.com/GreptimeTeam/greptimedb/pull/11488) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [refactor(standalone): compile local adapters alongside frontend](https://github.com/GreptimeTeam/greptimedb/pull/11482) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [perf(mito2): remove common-function from production dependencies](https://github.com/GreptimeTeam/greptimedb/pull/11481) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [refactor(client): encode region plans without the query crate](https://github.com/GreptimeTeam/greptimedb/pull/11480) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -17,7 +18,7 @@ Hi 👋 Weny here.
 - [fix(operator): restrict Narthex physical table partition keys](https://github.com/GreptimeTeam/greptimedb/pull/11466) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(operator): restrict Narthex physical table partition keys](https://github.com/WenyXu/greptimedb/pull/6) on [WenyXu/greptimedb](https://github.com/WenyXu/greptimedb) (2 days ago)
 - [refactor(cmd): expose BuiltinApp with pre_start for enterprise commands](https://github.com/GreptimeTeam/greptimedb/pull/11462) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [fix(partition): derive TSID when routing logical metric writes](https://github.com/GreptimeTeam/greptimedb/pull/11458) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
+- [fix(metric-engine): route metric writes by TSID and reuse sparse keys](https://github.com/GreptimeTeam/greptimedb/pull/11458) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [feat(metric-engine): support table ID hash partitions at creation](https://github.com/GreptimeTeam/greptimedb/pull/11451) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [feat(skill): resolve Linux targets for development images on macOS](https://github.com/GreptimeTeam/greptimedb/pull/11446) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [feat(metric-engine): enable KLL on internal metric columns by default](https://github.com/GreptimeTeam/greptimedb/pull/11408) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
@@ -32,7 +33,6 @@ Hi 👋 Weny here.
 - [perf(mito2): parallelize JSON conversion for large manifest file sets](https://github.com/GreptimeTeam/greptimedb/pull/11367) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 - [fix(fuzz): backport repartition and chaos test fixes to release/v1.3](https://github.com/GreptimeTeam/greptimedb/pull/11365) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 - [ci: refresh the v1.3 compatibility window for v1.3.2](https://github.com/GreptimeTeam/greptimedb/pull/11364) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [perf(mito2): cancel unpublished checkpoints on staging entry](https://github.com/GreptimeTeam/greptimedb/pull/11348) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 
 #### ⭐ Check out my recent stars
 
