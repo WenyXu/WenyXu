@@ -8,6 +8,11 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(meta): allow early repartitioning of Parquet metric tables](https://github.com/GreptimeTeam/greptimedb/pull/11531) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [docs: add a user guide for Metric Engine tables](https://github.com/GreptimeTeam/docs/pull/3136) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
+- [perf(mito2): share manifest and SST file maps across snapshots](https://github.com/GreptimeTeam/greptimedb/pull/11524) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [build(deps): align otel-arrow-rust with Arrow 59](https://github.com/GreptimeTeam/greptimedb/pull/11522) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(servers): abort sketch queries when the region RPC is cancelled](https://github.com/GreptimeTeam/greptimedb/pull/11521) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [ci: check otel-arrow-rust on the GreptimeDB maintenance branch](https://github.com/GreptimeTeam/otel-arrow/pull/2) on [GreptimeTeam/otel-arrow](https://github.com/GreptimeTeam/otel-arrow) (today)
 - [build(otel-arrow-rust): upgrade Arrow to 59](https://github.com/GreptimeTeam/otel-arrow/pull/1) on [GreptimeTeam/otel-arrow](https://github.com/GreptimeTeam/otel-arrow) (today)
 - [refactor(mito2): isolate region leadership transitions](https://github.com/GreptimeTeam/greptimedb/pull/11507) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -28,11 +33,6 @@ Hi 👋 Weny here.
 - [fix(operator): restrict Narthex physical table partition keys](https://github.com/WenyXu/greptimedb/pull/6) on [WenyXu/greptimedb](https://github.com/WenyXu/greptimedb) (3 days ago)
 - [refactor(cmd): expose BuiltinApp with pre_start for enterprise commands](https://github.com/GreptimeTeam/greptimedb/pull/11462) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [fix(metric-engine): route metric writes by TSID and reuse sparse keys](https://github.com/GreptimeTeam/greptimedb/pull/11458) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(metric-engine): support table ID hash partitions at creation](https://github.com/GreptimeTeam/greptimedb/pull/11451) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(skill): resolve Linux targets for development images on macOS](https://github.com/GreptimeTeam/greptimedb/pull/11446) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(metric-engine): enable KLL on internal metric columns by default](https://github.com/GreptimeTeam/greptimedb/pull/11408) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [fix(table): reject repartition column hints on physical metric tables](https://github.com/GreptimeTeam/greptimedb/pull/11407) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [refactor(mito2): clarify manifest remapping and codec naming](https://github.com/GreptimeTeam/greptimedb/pull/11401) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,7 +54,7 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 day ago)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (4 days ago)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (1 week ago)
