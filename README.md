@@ -8,6 +8,8 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [ci: add manual five-target metrics and logs benchmarks](https://github.com/GreptimeTeam/greptimedb/pull/11576) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(meta): unify datanode and flownode leases](https://github.com/GreptimeTeam/greptimedb/pull/11575) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [perf(mito2): reuse cached pages in local Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11562) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(meta): allow early repartitioning of Parquet metric tables](https://github.com/GreptimeTeam/greptimedb/pull/11531) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [docs: add a user guide for Metric Engine tables](https://github.com/GreptimeTeam/docs/pull/3136) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (1 day ago)
@@ -31,8 +33,6 @@ Hi 👋 Weny here.
 - [fix(partition): preserve equality predicates across range splits](https://github.com/GreptimeTeam/greptimedb/pull/11468) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 - [feat(repartition): prepare private split targets before cutover](https://github.com/GreptimeTeam/greptimedb/pull/11467) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 - [fix(operator): restrict Narthex physical table partition keys](https://github.com/GreptimeTeam/greptimedb/pull/11466) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [fix(operator): restrict Narthex physical table partition keys](https://github.com/WenyXu/greptimedb/pull/6) on [WenyXu/greptimedb](https://github.com/WenyXu/greptimedb) (4 days ago)
-- [refactor(cmd): expose BuiltinApp with pre_start for enterprise commands](https://github.com/GreptimeTeam/greptimedb/pull/11462) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 
 #### ⭐ Check out my recent stars
 
