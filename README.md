@@ -8,6 +8,7 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [perf(mito2): reuse cached pages in local Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11562) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(meta): allow early repartitioning of Parquet metric tables](https://github.com/GreptimeTeam/greptimedb/pull/11531) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [docs: add a user guide for Metric Engine tables](https://github.com/GreptimeTeam/docs/pull/3136) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (1 day ago)
 - [perf(mito2): share manifest and SST file maps across snapshots](https://github.com/GreptimeTeam/greptimedb/pull/11524) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -32,7 +33,6 @@ Hi 👋 Weny here.
 - [fix(operator): restrict Narthex physical table partition keys](https://github.com/GreptimeTeam/greptimedb/pull/11466) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 - [fix(operator): restrict Narthex physical table partition keys](https://github.com/WenyXu/greptimedb/pull/6) on [WenyXu/greptimedb](https://github.com/WenyXu/greptimedb) (4 days ago)
 - [refactor(cmd): expose BuiltinApp with pre_start for enterprise commands](https://github.com/GreptimeTeam/greptimedb/pull/11462) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [fix(metric-engine): route metric writes by TSID and reuse sparse keys](https://github.com/GreptimeTeam/greptimedb/pull/11458) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -55,7 +55,7 @@ Hi 👋 Weny here.
 #### 👷 Check out what I'm currently working on
 
 - [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
-- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (2 days ago)
+- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (today)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (5 days ago)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (1 week ago)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (3 weeks ago)
