@@ -8,6 +8,8 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(promql): pass the layout flag in the native frame planner test](https://github.com/GreptimeTeam/greptimedb/pull/11618) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(query): refresh stale leader routes before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11616) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(mito): expose merge inputs from serialized picker output](https://github.com/GreptimeTeam/greptimedb/pull/11609) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(kll): expose item weights through SortedView::iter](https://github.com/apache/datasketches-rust/pull/485) on [apache/datasketches-rust](https://github.com/apache/datasketches-rust) (today)
 - [fix(meta-srv): preserve heartbeat leases during leader changes](https://github.com/GreptimeTeam/greptimedb/pull/11601) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
@@ -31,8 +33,6 @@ Hi 👋 Weny here.
 - [docs: explain Narthex partition keys and Auto Repartition](https://github.com/GreptimeTeam/docs/pull/3133) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (3 days ago)
 - [perf(build): use the next trait solver for development and CI](https://github.com/GreptimeTeam/greptimedb/pull/11502) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [refactor(mito2): separate leader mode from region operations](https://github.com/GreptimeTeam/greptimedb/pull/11498) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(mito2): queue bulk inserts while entering staging](https://github.com/GreptimeTeam/greptimedb/pull/11496) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(metric-engine): limit hint restrictions and KLL defaults to Narthex](https://github.com/GreptimeTeam/greptimedb/pull/11488) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,10 +54,10 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (today)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (today)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (today)
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (6 days ago)
 
 #### 👯 Check out my recent followers
