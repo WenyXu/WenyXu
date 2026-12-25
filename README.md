@@ -8,6 +8,7 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(build): watch shared Git refs in linked worktrees](https://github.com/GreptimeTeam/greptimedb/pull/11632) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(promql): pass the layout flag in the native frame planner test](https://github.com/GreptimeTeam/greptimedb/pull/11618) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [fix(query): refresh stale leader routes before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11616) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [feat(mito): expose merge inputs from serialized picker output](https://github.com/GreptimeTeam/greptimedb/pull/11609) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -32,7 +33,6 @@ Hi 👋 Weny here.
 - [chore(toolchain): upgrade stable Rust to 1.100.1](https://github.com/GreptimeTeam/greptimedb/pull/11505) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 - [docs: explain Narthex partition keys and Auto Repartition](https://github.com/GreptimeTeam/docs/pull/3133) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (4 days ago)
 - [perf(build): use the next trait solver for development and CI](https://github.com/GreptimeTeam/greptimedb/pull/11502) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [refactor(mito2): separate leader mode from region operations](https://github.com/GreptimeTeam/greptimedb/pull/11498) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,7 +54,7 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 day ago)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (1 day ago)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (1 day ago)
