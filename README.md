@@ -8,6 +8,15 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(migration): pause metadata compaction during candidate open](https://github.com/GreptimeTeam/greptimedb/pull/11786) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(meta): keep ALTER poison after partial region success](https://github.com/GreptimeTeam/greptimedb/pull/11784) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [perf(frontend): batch logical table DDL across write requests](https://github.com/GreptimeTeam/greptimedb/pull/11775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(catalog): expose sketch indexes in information_schema.statistics](https://github.com/GreptimeTeam/greptimedb/pull/11770) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [docs: query sketch indexes with SQL in GreptimeDB Enterprise](https://github.com/GreptimeTeam/docs/pull/3166) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
+- [fix(mito2): unify region request admission and scheduling](https://github.com/GreptimeTeam/greptimedb/pull/11767) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(query): allow region handlers to retry a stream before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11759) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(mito2): sample the region role and version together for Narthex reads](https://github.com/GreptimeTeam/greptimedb/pull/11758) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(meta): assign physical metric column IDs in metasrv](https://github.com/GreptimeTeam/greptimedb/pull/11755) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(grafana): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/greptimedb/pull/11724) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(greptimedb-cluster): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/helm-charts/pull/486) on [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) (today)
 - [docs: correct the repartition warning for the object store WAL](https://github.com/GreptimeTeam/docs/pull/3161) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
@@ -24,15 +33,6 @@ Hi 👋 Weny here.
 - [ci: extend manual O11yBench comparisons for metrics, logs and traces](https://github.com/GreptimeTeam/greptimedb/pull/11576) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
 - [refactor(meta): unify datanode and flownode leases](https://github.com/GreptimeTeam/greptimedb/pull/11575) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
 - [perf(mito2): reuse cached pages in local Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11562) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [fix(meta): allow early repartitioning of Parquet metric tables](https://github.com/GreptimeTeam/greptimedb/pull/11531) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [docs: add a user guide for Metric Engine tables](https://github.com/GreptimeTeam/docs/pull/3136) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (6 days ago)
-- [perf(mito2): share manifest and SST file maps across snapshots](https://github.com/GreptimeTeam/greptimedb/pull/11524) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [build(deps): align otel-arrow-rust with Arrow 59](https://github.com/GreptimeTeam/greptimedb/pull/11522) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [fix(servers): abort sketch queries when the region RPC is cancelled](https://github.com/GreptimeTeam/greptimedb/pull/11521) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [ci: check otel-arrow-rust on the GreptimeDB maintenance branch](https://github.com/GreptimeTeam/otel-arrow/pull/2) on [GreptimeTeam/otel-arrow](https://github.com/GreptimeTeam/otel-arrow) (6 days ago)
-- [build(otel-arrow-rust): upgrade Arrow to 59](https://github.com/GreptimeTeam/otel-arrow/pull/1) on [GreptimeTeam/otel-arrow](https://github.com/GreptimeTeam/otel-arrow) (6 days ago)
-- [refactor(mito2): isolate region leadership transitions](https://github.com/GreptimeTeam/greptimedb/pull/11507) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [refactor(mito2): separate leader mode from region operations](https://github.com/GreptimeTeam/greptimedb/pull/11506) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 
 #### ⭐ Check out my recent stars
 
