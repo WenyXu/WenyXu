@@ -8,6 +8,9 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(grafana): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/greptimedb/pull/11724) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(greptimedb-cluster): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/helm-charts/pull/486) on [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) (today)
+- [docs: correct the repartition warning for the object store WAL](https://github.com/GreptimeTeam/docs/pull/3161) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
 - [fix(build): watch shared Git refs in linked worktrees](https://github.com/GreptimeTeam/greptimedb/pull/11632) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [fix(promql): pass the layout flag in the native frame planner test](https://github.com/GreptimeTeam/greptimedb/pull/11618) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
 - [fix(query): refresh stale leader routes before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11616) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
@@ -30,9 +33,6 @@ Hi 👋 Weny here.
 - [build(otel-arrow-rust): upgrade Arrow to 59](https://github.com/GreptimeTeam/otel-arrow/pull/1) on [GreptimeTeam/otel-arrow](https://github.com/GreptimeTeam/otel-arrow) (6 days ago)
 - [refactor(mito2): isolate region leadership transitions](https://github.com/GreptimeTeam/greptimedb/pull/11507) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 - [refactor(mito2): separate leader mode from region operations](https://github.com/GreptimeTeam/greptimedb/pull/11506) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [chore(toolchain): upgrade stable Rust to 1.100.1](https://github.com/GreptimeTeam/greptimedb/pull/11505) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
-- [docs: explain Narthex partition keys and Auto Repartition](https://github.com/GreptimeTeam/docs/pull/3133) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (1 week ago)
-- [perf(build): use the next trait solver for development and CI](https://github.com/GreptimeTeam/greptimedb/pull/11502) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 week ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,11 +54,11 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (3 days ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
+- [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (today)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (4 days ago)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (4 days ago)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (4 days ago)
-- [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 week ago)
 
 #### 👯 Check out my recent followers
 
