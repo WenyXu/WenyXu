@@ -8,6 +8,9 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(meta): preserve column and primary key order during reconciliation](https://github.com/GreptimeTeam/greptimedb/pull/11824) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(region): carry primary key IDs in SyncColumns](https://github.com/GreptimeTeam/greptime-proto/pull/368) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (today)
+- [test(meta): cover metric column ID allocation and recovery across datanodes](https://github.com/GreptimeTeam/greptimedb/pull/11822) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(migration): pause metadata compaction during candidate open](https://github.com/GreptimeTeam/greptimedb/pull/11786) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [fix(meta): keep ALTER poison after partial region success](https://github.com/GreptimeTeam/greptimedb/pull/11784) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [perf(frontend): batch logical table DDL across write requests](https://github.com/GreptimeTeam/greptimedb/pull/11775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -30,9 +33,6 @@ Hi 👋 Weny here.
 - [fix(mito): validate manifest deltas against the installed checkpoint](https://github.com/GreptimeTeam/greptimedb/pull/11599) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
 - [feat(sketch): support rank queries on Iceberg hash values](https://github.com/GreptimeTeam/greptimedb/pull/11597) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
 - [feat(proto): add a transform to sketch rank queries](https://github.com/GreptimeTeam/greptime-proto/pull/366) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (5 days ago)
-- [ci: extend manual O11yBench comparisons for metrics, logs and traces](https://github.com/GreptimeTeam/greptimedb/pull/11576) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [refactor(meta): unify datanode and flownode leases](https://github.com/GreptimeTeam/greptimedb/pull/11575) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [perf(mito2): reuse cached pages in local Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11562) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,7 +54,7 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 day ago)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (5 days ago)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (5 days ago)
