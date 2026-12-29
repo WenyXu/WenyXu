@@ -8,31 +8,31 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
-- [fix(migration): pause metadata compaction during candidate open](https://github.com/GreptimeTeam/greptimedb/pull/11786) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(meta): keep ALTER poison after partial region success](https://github.com/GreptimeTeam/greptimedb/pull/11784) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [perf(frontend): batch logical table DDL across write requests](https://github.com/GreptimeTeam/greptimedb/pull/11775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(catalog): expose sketch indexes in information_schema.statistics](https://github.com/GreptimeTeam/greptimedb/pull/11770) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [docs: query sketch indexes with SQL in GreptimeDB Enterprise](https://github.com/GreptimeTeam/docs/pull/3166) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
-- [fix(mito2): unify region request admission and scheduling](https://github.com/GreptimeTeam/greptimedb/pull/11767) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [feat(query): allow region handlers to retry a stream before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11759) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(mito2): sample the region role and version together for Narthex reads](https://github.com/GreptimeTeam/greptimedb/pull/11758) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(meta): assign physical metric column IDs in metasrv](https://github.com/GreptimeTeam/greptimedb/pull/11755) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(grafana): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/greptimedb/pull/11724) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [fix(greptimedb-cluster): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/helm-charts/pull/486) on [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) (today)
-- [docs: correct the repartition warning for the object store WAL](https://github.com/GreptimeTeam/docs/pull/3161) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (today)
-- [fix(build): watch shared Git refs in linked worktrees](https://github.com/GreptimeTeam/greptimedb/pull/11632) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(promql): pass the layout flag in the native frame planner test](https://github.com/GreptimeTeam/greptimedb/pull/11618) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [fix(query): refresh stale leader routes before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11616) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [feat(mito): expose merge inputs from serialized picker output](https://github.com/GreptimeTeam/greptimedb/pull/11609) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [feat(kll): expose item weights through SortedView::iter](https://github.com/apache/datasketches-rust/pull/485) on [apache/datasketches-rust](https://github.com/apache/datasketches-rust) (4 days ago)
-- [fix(meta-srv): preserve heartbeat leases during leader changes](https://github.com/GreptimeTeam/greptimedb/pull/11601) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [feat(mito): support native Narthex sources in extension scans](https://github.com/GreptimeTeam/greptimedb/pull/11600) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [fix(mito): validate manifest deltas against the installed checkpoint](https://github.com/GreptimeTeam/greptimedb/pull/11599) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [feat(sketch): support rank queries on Iceberg hash values](https://github.com/GreptimeTeam/greptimedb/pull/11597) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
-- [feat(proto): add a transform to sketch rank queries](https://github.com/GreptimeTeam/greptime-proto/pull/366) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (4 days ago)
-- [ci: extend manual O11yBench comparisons for metrics, logs and traces](https://github.com/GreptimeTeam/greptimedb/pull/11576) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [refactor(meta): unify datanode and flownode leases](https://github.com/GreptimeTeam/greptimedb/pull/11575) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [perf(mito2): reuse cached pages in local Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11562) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [fix(migration): pause metadata compaction during candidate open](https://github.com/GreptimeTeam/greptimedb/pull/11786) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(meta): keep ALTER poison after partial region success](https://github.com/GreptimeTeam/greptimedb/pull/11784) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [perf(frontend): batch logical table DDL across write requests](https://github.com/GreptimeTeam/greptimedb/pull/11775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(catalog): expose sketch indexes in information_schema.statistics](https://github.com/GreptimeTeam/greptimedb/pull/11770) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [docs: query sketch indexes with SQL in GreptimeDB Enterprise](https://github.com/GreptimeTeam/docs/pull/3166) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (1 day ago)
+- [fix(mito2): unify region request admission and scheduling](https://github.com/GreptimeTeam/greptimedb/pull/11767) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [feat(query): allow region handlers to retry a stream before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11759) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(mito2): sample the region role and version together for Narthex reads](https://github.com/GreptimeTeam/greptimedb/pull/11758) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(meta): assign physical metric column IDs in metasrv](https://github.com/GreptimeTeam/greptimedb/pull/11755) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(grafana): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/greptimedb/pull/11724) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
+- [fix(greptimedb-cluster): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/helm-charts/pull/486) on [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) (1 day ago)
+- [docs: correct the repartition warning for the object store WAL](https://github.com/GreptimeTeam/docs/pull/3161) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (1 day ago)
+- [fix(build): watch shared Git refs in linked worktrees](https://github.com/GreptimeTeam/greptimedb/pull/11632) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (4 days ago)
+- [fix(promql): pass the layout flag in the native frame planner test](https://github.com/GreptimeTeam/greptimedb/pull/11618) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [fix(query): refresh stale leader routes before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11616) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [feat(mito): expose merge inputs from serialized picker output](https://github.com/GreptimeTeam/greptimedb/pull/11609) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [feat(kll): expose item weights through SortedView::iter](https://github.com/apache/datasketches-rust/pull/485) on [apache/datasketches-rust](https://github.com/apache/datasketches-rust) (5 days ago)
+- [fix(meta-srv): preserve heartbeat leases during leader changes](https://github.com/GreptimeTeam/greptimedb/pull/11601) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [feat(mito): support native Narthex sources in extension scans](https://github.com/GreptimeTeam/greptimedb/pull/11600) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [fix(mito): validate manifest deltas against the installed checkpoint](https://github.com/GreptimeTeam/greptimedb/pull/11599) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [feat(sketch): support rank queries on Iceberg hash values](https://github.com/GreptimeTeam/greptimedb/pull/11597) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
+- [feat(proto): add a transform to sketch rank queries](https://github.com/GreptimeTeam/greptime-proto/pull/366) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (5 days ago)
+- [ci: extend manual O11yBench comparisons for metrics, logs and traces](https://github.com/GreptimeTeam/greptimedb/pull/11576) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
+- [refactor(meta): unify datanode and flownode leases](https://github.com/GreptimeTeam/greptimedb/pull/11575) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
+- [perf(mito2): reuse cached pages in local Narthex series merges](https://github.com/GreptimeTeam/greptimedb/pull/11562) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,11 +54,11 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
-- [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (today)
-- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (4 days ago)
-- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (4 days ago)
-- [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (4 days ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (1 day ago)
+- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (5 days ago)
+- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (5 days ago)
+- [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (5 days ago)
 
 #### 👯 Check out my recent followers
 
