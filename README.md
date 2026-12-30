@@ -8,6 +8,13 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [refactor(mito2): extract RegionContext into its own module](https://github.com/GreptimeTeam/greptimedb/pull/11944) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [refactor(mito2): encapsulate region manifest publication](https://github.com/GreptimeTeam/greptimedb/pull/11943) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(meta): clear stale table poison after reconciliation](https://github.com/GreptimeTeam/greptimedb/pull/11941) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(repartition): prevent overlapping write routes during region splits](https://github.com/GreptimeTeam/greptimedb/pull/11935) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(rpc): preserve error codes and ignore late mailbox replies](https://github.com/GreptimeTeam/greptimedb/pull/11934) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [fix(frontend): share Flow delivery and rate-limit queue drop logs](https://github.com/GreptimeTeam/greptimedb/pull/11929) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(mito2): expose the partition expression version for leader reads](https://github.com/GreptimeTeam/greptimedb/pull/11924) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [ci: align general logs scale choices with o11ybench](https://github.com/GreptimeTeam/greptimedb/pull/11900) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [perf(meta): batch table info and route cache misses across requests](https://github.com/GreptimeTeam/greptimedb/pull/11891) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [refactor(meta): share region routing and repartition reply handling](https://github.com/GreptimeTeam/greptimedb/pull/11860) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -26,13 +33,6 @@ Hi 👋 Weny here.
 - [fix(mito2): sample the region role and version together for Narthex reads](https://github.com/GreptimeTeam/greptimedb/pull/11758) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(meta): assign physical metric column IDs in metasrv](https://github.com/GreptimeTeam/greptimedb/pull/11755) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(grafana): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/greptimedb/pull/11724) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
-- [fix(greptimedb-cluster): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/helm-charts/pull/486) on [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) (2 days ago)
-- [docs: correct the repartition warning for the object store WAL](https://github.com/GreptimeTeam/docs/pull/3161) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (2 days ago)
-- [fix(build): watch shared Git refs in linked worktrees](https://github.com/GreptimeTeam/greptimedb/pull/11632) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (5 days ago)
-- [fix(promql): pass the layout flag in the native frame planner test](https://github.com/GreptimeTeam/greptimedb/pull/11618) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [fix(query): refresh stale leader routes before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11616) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [feat(mito): expose merge inputs from serialized picker output](https://github.com/GreptimeTeam/greptimedb/pull/11609) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (6 days ago)
-- [feat(kll): expose item weights through SortedView::iter](https://github.com/apache/datasketches-rust/pull/485) on [apache/datasketches-rust](https://github.com/apache/datasketches-rust) (6 days ago)
 
 #### ⭐ Check out my recent stars
 
