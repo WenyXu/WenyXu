@@ -15,7 +15,7 @@ Hi 👋 Weny here.
 - [fix(rpc): preserve error codes and ignore late mailbox replies](https://github.com/GreptimeTeam/greptimedb/pull/11934) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix(frontend): share Flow delivery and rate-limit queue drop logs](https://github.com/GreptimeTeam/greptimedb/pull/11929) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(mito2): expose the partition expression version for leader reads](https://github.com/GreptimeTeam/greptimedb/pull/11924) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
-- [ci: align general logs scale choices with o11ybench](https://github.com/GreptimeTeam/greptimedb/pull/11900) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [ci: split log benchmarks and standardize manual o11ybench profiles](https://github.com/GreptimeTeam/greptimedb/pull/11900) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [perf(meta): batch table info and route cache misses across requests](https://github.com/GreptimeTeam/greptimedb/pull/11891) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [refactor(meta): share region routing and repartition reply handling](https://github.com/GreptimeTeam/greptimedb/pull/11860) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [refactor(meta): share region requests and migration timeout handling](https://github.com/GreptimeTeam/greptimedb/pull/11859) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
