@@ -8,6 +8,9 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix: defer concurrent wakes until the previous poll releases its slot](https://github.com/GreptimeTeam/catio/pull/4) on [GreptimeTeam/catio](https://github.com/GreptimeTeam/catio) (today)
+- [feat(admin): clear selected caches across datanodes](https://github.com/GreptimeTeam/greptimedb/pull/12013) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(region): add a node-level clear cache request](https://github.com/GreptimeTeam/greptime-proto/pull/373) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (today)
 - [fix(otlp): expose the HTTP metrics route for custom routers](https://github.com/GreptimeTeam/greptimedb/pull/12000) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(admin): warm table files and indexes by time range](https://github.com/GreptimeTeam/greptimedb/pull/11998) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(catalog): expose cache usage and SST residency](https://github.com/GreptimeTeam/greptimedb/pull/11994) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
@@ -30,9 +33,6 @@ Hi 👋 Weny here.
 - [test(meta): cover metric column ID allocation and recovery across datanodes](https://github.com/GreptimeTeam/greptimedb/pull/11822) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(migration): pause metadata compaction during candidate open](https://github.com/GreptimeTeam/greptimedb/pull/11786) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [fix(meta): keep ALTER poison after partial region success](https://github.com/GreptimeTeam/greptimedb/pull/11784) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [perf(frontend): batch logical table DDL across write requests](https://github.com/GreptimeTeam/greptimedb/pull/11775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(catalog): expose sketch indexes in information_schema.statistics](https://github.com/GreptimeTeam/greptimedb/pull/11770) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [docs: query sketch indexes with SQL in GreptimeDB Enterprise](https://github.com/GreptimeTeam/docs/pull/3166) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (3 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -55,9 +55,9 @@ Hi 👋 Weny here.
 #### 👷 Check out what I'm currently working on
 
 - [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
-- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (2 days ago)
+- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (today)
+- [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (today)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (3 days ago)
-- [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 week ago)
 - [apache/datasketches-rust](https://github.com/apache/datasketches-rust) - A software library of stochastic streaming algorithms, a.k.a. sketches. (1 week ago)
 
 #### 👯 Check out my recent followers
