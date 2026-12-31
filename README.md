@@ -8,6 +8,7 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(mito2): preserve rows and register logical regions on manifest sync](https://github.com/GreptimeTeam/greptimedb/pull/12030) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [fix: defer concurrent wakes until the previous poll releases its slot](https://github.com/GreptimeTeam/catio/pull/4) on [GreptimeTeam/catio](https://github.com/GreptimeTeam/catio) (today)
 - [feat(admin): clear selected caches across datanodes](https://github.com/GreptimeTeam/greptimedb/pull/12013) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [feat(region): add a node-level clear cache request](https://github.com/GreptimeTeam/greptime-proto/pull/373) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (today)
@@ -32,7 +33,6 @@ Hi 👋 Weny here.
 - [feat(region): carry primary key IDs in SyncColumns](https://github.com/GreptimeTeam/greptime-proto/pull/368) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (2 days ago)
 - [test(meta): cover metric column ID allocation and recovery across datanodes](https://github.com/GreptimeTeam/greptimedb/pull/11822) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [fix(migration): pause metadata compaction during candidate open](https://github.com/GreptimeTeam/greptimedb/pull/11786) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(meta): keep ALTER poison after partial region success](https://github.com/GreptimeTeam/greptimedb/pull/11784) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 
 #### ⭐ Check out my recent stars
 
