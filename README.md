@@ -8,6 +8,11 @@ Hi 👋 Weny here.
 
 #### 🔨 Check out my recent pull requests
 
+- [fix(otlp): expose the HTTP metrics route for custom routers](https://github.com/GreptimeTeam/greptimedb/pull/12000) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(admin): warm table files and indexes by time range](https://github.com/GreptimeTeam/greptimedb/pull/11998) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(catalog): expose cache usage and SST residency](https://github.com/GreptimeTeam/greptimedb/pull/11994) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
+- [feat(region): add a table warmup request](https://github.com/GreptimeTeam/greptime-proto/pull/372) on [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) (today)
+- [fix(procedure): retry failed checkpoints before advancing](https://github.com/GreptimeTeam/greptimedb/pull/11988) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (today)
 - [refactor(mito2): extract RegionContext into its own module](https://github.com/GreptimeTeam/greptimedb/pull/11944) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [refactor(mito2): encapsulate region manifest publication](https://github.com/GreptimeTeam/greptimedb/pull/11943) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [fix(meta): clear stale table poison after reconciliation](https://github.com/GreptimeTeam/greptimedb/pull/11941) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
@@ -16,7 +21,7 @@ Hi 👋 Weny here.
 - [fix(frontend): share Flow delivery and rate-limit queue drop logs](https://github.com/GreptimeTeam/greptimedb/pull/11929) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [feat(mito2): expose the partition expression version for leader reads](https://github.com/GreptimeTeam/greptimedb/pull/11924) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
 - [ci: split log benchmarks and standardize manual o11ybench profiles](https://github.com/GreptimeTeam/greptimedb/pull/11900) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (1 day ago)
-- [perf(meta): batch table info and route cache misses across requests](https://github.com/GreptimeTeam/greptimedb/pull/11891) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
+- [perf(meta): batch concurrent table info and route cache misses](https://github.com/GreptimeTeam/greptimedb/pull/11891) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [refactor(meta): share region routing and repartition reply handling](https://github.com/GreptimeTeam/greptimedb/pull/11860) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [refactor(meta): share region requests and migration timeout handling](https://github.com/GreptimeTeam/greptimedb/pull/11859) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
 - [perf: share logical table DDL refreshes and reuse metric schema lookups](https://github.com/GreptimeTeam/greptimedb/pull/11856) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (2 days ago)
@@ -28,11 +33,6 @@ Hi 👋 Weny here.
 - [perf(frontend): batch logical table DDL across write requests](https://github.com/GreptimeTeam/greptimedb/pull/11775) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [fix(catalog): expose sketch indexes in information_schema.statistics](https://github.com/GreptimeTeam/greptimedb/pull/11770) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 - [docs: query sketch indexes with SQL in GreptimeDB Enterprise](https://github.com/GreptimeTeam/docs/pull/3166) on [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) (3 days ago)
-- [fix(mito2): unify region request admission and scheduling](https://github.com/GreptimeTeam/greptimedb/pull/11767) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [feat(query): allow region handlers to retry a stream before the first batch](https://github.com/GreptimeTeam/greptimedb/pull/11759) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(mito2): sample the region role and version together for Narthex reads](https://github.com/GreptimeTeam/greptimedb/pull/11758) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(meta): assign physical metric column IDs in metasrv](https://github.com/GreptimeTeam/greptimedb/pull/11755) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
-- [fix(grafana): add flownode to the logs dashboard role filter](https://github.com/GreptimeTeam/greptimedb/pull/11724) on [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) (3 days ago)
 
 #### ⭐ Check out my recent stars
 
@@ -54,7 +54,7 @@ Hi 👋 Weny here.
 
 #### 👷 Check out what I'm currently working on
 
-- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (1 day ago)
+- [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. (today)
 - [GreptimeTeam/greptime-proto](https://github.com/GreptimeTeam/greptime-proto) - GreptimeDB protobuf files. (2 days ago)
 - [GreptimeTeam/helm-charts](https://github.com/GreptimeTeam/helm-charts) - Helm charts for GreptimeDB deployment. (3 days ago)
 - [GreptimeTeam/docs](https://github.com/GreptimeTeam/docs) - Document for GreptimeDB (1 week ago)
